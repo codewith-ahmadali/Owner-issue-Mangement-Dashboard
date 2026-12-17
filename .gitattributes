@@ -1,2 +1,53 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+Building Watch — Prototype Dashboard
+
+A working frontend prototype for tracking building maintenance issues, alerts, and statuses across residential and commercial properties. Built with HTML5, CSS3, and Vanilla JavaScript using sample/mock data only (no real personal data, paid APIs, or external dependencies).
+
+Live Demo
+
+• Live Prototype Link: https://codewith-ahmadali.github.io/Owner-issue-Mangement-Dashboard/
+• Source Code Repository: https://github.com/codewith-ahmadali/Owner-issue-Mangement-Dashboard
+
+Features & Demo Flow
+
+1. Property Manager Dashboard (index.html):
+	• Full Issue List: Displays Building Number, Room/Unit Number, Category, Severity Level, and Status.
+	• Dynamic Filtering: Filter alerts by Building Number (BLD-01, BLD-02, BLD-03) and Severity Level (Low, Medium, High, Critical).
+	• Interactive Detail Modal: Click the Detail button on any row to view the full issue description, assigned technician, reporter, and date reported.
+2. Tenants View (complain.html):
+	• Click Go to Tenants View in the top navigation bar to preview the tenant complaint form layout (Building No, Room No, Issue Type, Severity Level, and Problem Details). (Note: The tenant form is currently a static frontend UI preview and does not save new entries to the dashboard yet.)
+3. Responsive Design (style.css):
+	• Adapts cleanly across desktop and mobile screen sizes.
+
+Project Structure
+
+Show Code
+Download diagram SVG
+
+How to Setup & Run Locally
+
+Because this project loads data from building-watch-data.json using the browser fetch() API, run it through a local web server (opening index.html directly via file:// may be blocked by browser CORS policies):
+
+Option 1: Using VS Code Live Server (Recommended)
+
+1. Open the project folder in Visual Studio Code.
+2. Install the Live Server extension.
+3. Right-click index.html and select Open with Live Server.
+
+Option 2: Using Python
+
+1. Open a terminal inside the project folder.
+2. Run:bash
+python -m http.server 8000
+Use code with caution.
+3. Visit http://localhost:8000 in your browser.
+
+Future Roadmap (Full Production Version)
+
+For this prototype, role switching is handled via top navigation links (Property Manager Dashboard and Go to Tenants View) for fast, friction-free demo testing. In a full production release, this can be expanded with:
+• Live Form Submission & Database Storage: Connect the tenant complaint form so newly submitted issues automatically appear on the Property Manager Dashboard.
+• Role-Based Authentication (Sign-In / Invite-Only Sign-Up): Secure login using a service like Firebase Authentication or Supabase to separate access for Property Managers, Tenants, and Maintenance Technicians.
+• Technician Portal: A dedicated view where assigned technicians can view their open tickets and update repair statuses in real time.
+
+Data & Privacy Note
+
+• All building names (Maple Heights, Oakwood Plaza, Cedar View Towers), unit numbers, and issue reports in building-watch-data.json are 100% fictional mock data created solely for demonstration purposes.

@@ -1,0 +1,111 @@
+{
+  "buildings": [
+    {
+      "id": "BLD-01",
+      "name": "Maple Heights",
+      "totalUnits": 24,
+      "occupiedUnits": 22,
+      "status": "Active"
+    },
+    {
+      "id": "BLD-02",
+      "name": "Oakwood Plaza",
+      "totalUnits": 18,
+      "occupiedUnits": 18,
+      "status": "Active"
+    },
+    {
+      "id": "BLD-03",
+      "name": "Cedar View Towers",
+      "totalUnits": 40,
+      "occupiedUnits": 37,
+      "status": "Maintenance"
+    }
+  ],
+  "issues": [
+    {
+      "id": "ISS-101",
+      "buildingId": "BLD-01",
+      "buildingName": "Maple Heights",
+      "unit": "Unit 104",
+      "title": "Water leak under kitchen sink",
+      "category": "Plumbing",
+      "severity": "High",
+      "status": "Open",
+      "reportedBy": "Tenant A (Mock)",
+      "createdAt": "2026-12-16T09:15:00Z",
+      "description": "Steady drip from the main PVC pipe under the kitchen sink. Water pooling on cabinet floor.",
+      "assignedTo": "Unassigned"
+    },
+    {
+      "id": "ISS-102",
+      "buildingId": "BLD-03",
+      "buildingName": "Cedar View Towers",
+      "unit": "Lobby",
+      "title": "Elevator B stuck on 3rd floor",
+      "category": "Electrical",
+      "severity": "Critical",
+      "status": "In Progress",
+      "reportedBy": "Building Security (Mock)",
+      "createdAt": "2026-12-16T11:30:00Z",
+      "description": "Elevator doors fail to open automatically on floor 3. Technician dispatched.",
+      "assignedTo": "Metro Lift Services"
+    },
+    {
+      "id": "ISS-103",
+      "buildingId": "BLD-02",
+      "buildingName": "Oakwood Plaza",
+      "unit": "Unit 205",
+      "title": "HVAC not blowing warm air",
+      "category": "HVAC",
+      "severity": "Medium",
+      "status": "Open",
+      "reportedBy": "Tenant B (Mock)",
+      "createdAt": "2026-12-15T14:20:00Z",
+      "description": "Thermostat is set to 72F, fan runs continuously but only blows room temperature air.",
+      "assignedTo": "CoolAir Techs"
+    },
+    {
+      "id": "ISS-104",
+      "buildingId": "BLD-01",
+      "buildingName": "Maple Heights",
+      "unit": "Garage B1",
+      "title": "Flickering overhead LED light",
+      "category": "Electrical",
+      "severity": "Low",
+      "status": "Resolved",
+      "reportedBy": "Maintenance Staff (Mock)",
+      "createdAt": "2026-12-12T08:00:00Z",
+      "description": "Light fixture near spot #14 flickering rapidly. Replaced ballast and LED tube.",
+      "assignedTo": "Internal Maintenance"
+    },
+    {
+      "id": "ISS-105",
+      "buildingId": "BLD-03",
+      "buildingName": "Cedar View Towers",
+      "unit": "Unit 1102",
+      "title": "Balcony sliding door lock jammed",
+      "category": "Hardware",
+      "severity": "Medium",
+      "status": "In Progress",
+      "reportedBy": "Tenant C (Mock)",
+      "createdAt": "2026-12-14T16:45:00Z",
+      "description": "Latch mechanism does not engage when closed. Replacement lock ordered.",
+      "assignedTo": "Internal Maintenance"
+    },
+    {
+      "id": "ISS-106",
+      "buildingId": "BLD-02",
+      "buildingName": "Oakwood Plaza",
+      "unit": "Roof",
+      "title": "Smoke detector low battery chirp",
+      "category": "Safety",
+      "severity": "High",
+      "status": "Open",
+      "reportedBy": "System Alert (Mock)",
+      "createdAt": "2026-12-17T06:10:00Z",
+      "description": "Hallway smoke detector near roof stairwell emitting low battery warning beep.",
+      "assignedTo": "Unassigned"
+    }
+  ]
+}

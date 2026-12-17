@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="User's Portfolio">
+        <link rel="stylesheet" href="complain.css">
+        <script src="script.js" defer></script>
+        <title>User's | Portfolio</title>
+    </head>
+    <body id="top">
+    <header class="outer-navbar">
+        <div class="inner-navbar">
+            <a href="#top" class="logo">Building watch</a>
+            <div class="nav-action">
+                <a href="index.html">Property Manager Dashboard</a>
+            </div>
+        </div>
+    </header>
+    <main class="complain-main">
+            <form class="complain-form" aria-labelledby="complain-form">
+                <h1 id="room-no">Demo Form</h1>
+                <div class="building-no box">
+                    <Label for="building-no">Building No:</Label>
+                    <input type="text" id="building-no" name="building-no" Pattern="[a-zA-Z1-0\s]+" required placeholder="Already filled if log in by tenant">
+                </div>
+                <div class="room-no box">
+                    <Label for="room-no">Room No:</Label>
+                    <input type="text" id="room-no" name="room-no" Pattern="[a-zA-Z1-0\s]+" required placeholder="Already filled if log in by tenant">
+                </div>
+                <div class="issue-type box">
+                    <fieldset>
+                        <legend>Issue Type</legend>
+                        <select name="issue-type" id="issue-type">
+                        <option value="Leaking Pipe">Leaking Pipe</option>
+                        <option value="Broken Elevator">Broken Elevator</option>
+                        <option value="AC issue">AC issue</option>
+                        </select>
+                    </fieldset>
+                </div>
+                <div class="issue-severty box">
+                    <fieldset>
+                        <legend>severity level</legend>
+                        <select name="severty" id="severty">
+                        <option value="Low">Low</option>
+                        <option value="Medium">Medium</option>
+                        <option value="High">High</option>
+                        <option value="Critical">critical</option>
+                        </select>
+                    </fieldset>
+                </div>
+                <div class="detail box">
+                    <label for="detail">Explain the problem detail:</label>
+                    <textarea name="detail" id="detail"></textarea>
+                </div>
+                <button class="form-button" type="submit" name="submit">Confirm Problem</button>
+            </form>
+        </main>
+    <footer class="outer-footer">
+            <div class="inner-footer">
+                <p>&copy; 2026 User</p>
+            </div>
+    </footer>
+    </body>
+</html>

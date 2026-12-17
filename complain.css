@@ -1,0 +1,421 @@
+@font-face {
+    font-family: "Plus Jakarta Sans";
+    src: url("fonts/PlusJakartaSans-VariableFont_wght.woff2") format("woff2");
+    font-weight: 400 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root{
+    --bg-page:#f8fafc;
+    --bg-surface:#ffffff;
+    --border-subtle:color-mix(in srgb , var(--primary-color),#000 15%);
+    --border-hover:#ffffff;
+
+    --primary-color: #52525B;
+    --secondary-color:#9a9aa6;
+    --accent-color:#27272A;
+    --accent-hover:#9a9aa6;
+
+    --link-text:#11022e;
+    --main-text:#2a2a56;
+    --muted-text:#71717A;
+    --inverse-text:#ffffff;
+
+    --radius-small:10px;
+    --radius-large:20px;
+
+    --padding-inline-small:12px;
+    --padding-inline-large:24px;
+    --padding-inline-extralarge:36px;
+    --padding-button:8px 16px;
+    --padding-buttonsmall:6px 12px;
+    --padding-badge:4px 10px;
+
+    --padding-block-small:12px;
+    --padding-block-large:24px;
+    --padding-block-extralarge:36px;
+}
+
+*,
+*::after,
+*::before{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+@media (prefers-reduced-motion: no-preference){
+    html{
+        scroll-behavior: smooth;
+    }
+}
+
+body{
+    font-family: "Plus Jakarta Sans" ,System-ui, -apple-system, sans-serif;
+    background-color:var(--bg-page);
+    color:var(--main-text);
+    width: 100%;
+    font-size: 16px;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+a{
+    text-decoration: none;
+    color: color-mix(in srgb, var(--link-text) 70%, #000);
+    font-weight: 600;
+}
+
+/* ---- Header & Footer -----*/
+
+.outer-navbar,
+.outer-footer{
+    width:100%;
+    border-bottom:1px solid var(--border-subtle);
+    background-color: var(--primary-color);
+    padding-block: var(--padding-block-small);
+}
+
+/*---- inner navbar ----*/
+
+.inner-navbar{
+    display: flex;
+    flex-wrap: wrap;
+    position: relative;
+    align-items: center;
+    background-color: transparent;
+    padding-inline: var(--padding-inline-small);
+    padding-block: var(--padding-block-small);
+    gap:16px;
+    max-width: 1260px;
+    margin: 0 auto;
+}
+
+.logo{
+    display: inline-flex;
+    color: var(--main-text);
+    font-size: 24px;
+    font-weight: 700;
+    margin-right: auto;
+    border-radius: var(--radius-small);
+    padding: var(--padding-buttonsmall);
+    background-color: var(--bg-page);
+    border: 1px solid transparent;
+    transition: transform 0.25s ease,border-color 0.25s ease,background-color 0.25s ease;
+}
+
+.logo:focus-visible,
+.logo:hover{
+    transform: scale(1.03);
+    border-color: var(--border-hover);
+}
+
+.logo:active{
+    transform: translateY(1px);
+    border-color: var(--border-hover);
+}
+
+/*---- Hire Me Option ---- */
+.nav-action{
+    display: inline-flex;
+    align-items: center;
+}
+
+.nav-action a{
+    background-color: var(--accent-color);
+    color: var(--inverse-text);
+    font-size: 16px;
+    font-weight: 700;
+    height: 35px;
+    line-height: 1.2rem;
+    padding: var(--padding-buttonsmall);
+    border: 1px solid var(--border-hover);
+    border-radius: var(--radius-small);
+    transition: border-color 0.25s ease, transform 0.25s ease,background-color 0.25s ease,color 0.25s ease;
+}
+
+.nav-action a:focus-visible,
+.nav-action a:hover{
+    transform: translateY(-1px);
+    background-color:var(--secondary-color);
+    border-color: var(--border-subtle);
+}
+
+.nav-action a:active{
+    transform: translate(1px);
+}
+
+/*---- Inner Footer ----*/
+
+.outer-footer{
+    border-top: 2px solid var(--border-subtle);
+}
+
+.inner-footer{
+    display: flex;
+    flex-direction: column;
+    width: auto;
+    height: auto;
+    background-color: transparent;
+    padding-inline: var(--padding-inline-small);
+}
+
+.inner-footer>p{
+    padding-block: var(--padding-block-small);
+    color: var(--muted-text);
+    font-weight: 500;
+}
+
+/* ---- Main body ----*/
+
+.complain-main,
+.dashboard-main{
+    display: flex;
+    flex-direction: column;
+    gap:24px;
+    padding-block: var(--padding-block-large);
+}
+
+.complain-form{
+    display: flex;
+    flex-direction: column;
+    max-width: 860px;
+    align-items: center;
+    gap: 8px;
+    padding-inline: var(--padding-inline-large);
+    padding-block: var(--padding-block-small);
+    background-color: var(--bg-surface);
+    border-radius: var(--radius-large);
+    box-shadow: 0px 8px 20px var(--accent-color);
+    margin: 0 auto;
+}
+
+.box{
+    width: 100%;
+}
+
+.complain-form input,
+.complain-form select{
+    width: 100%;
+}
+
+.complain-form label,
+.complain-form legend{
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.complain-form h1{
+    background-color: var(--secondary-color);
+    padding: var(--padding-button);
+    font-size: 20px;
+    border-radius: var(--radius-small);
+}
+
+.complain-form button{
+    font-weight: 16px;
+    font-weight: 600;
+    border-radius: var(--radius-small);
+    padding: var(--padding-buttonsmall);
+    background-color: var(--accent-color);
+    color: var(--inverse-text);
+}
+
+.complain-form textarea{
+    width: 100%;
+}
+
+
+/*---- dashboard body ----*/
+
+.inner-dashboard{
+    max-width: 760px;
+    display: flex;
+    width: 100%;
+    flex-wrap: wrap;
+    margin: 0 auto;
+    background-color: var(--bg-surface);
+    border-radius: var(--radius-small);
+    padding-inline: var(--padding-inline-small);
+    padding-block: var(--padding-block-small);
+    border: 1px solid var(--border-subtle);
+}
+
+.inner-dashboard button{
+    padding: var(--padding-buttonsmall);
+    border-radius: var(--radius-small);
+    margin-right: auto;
+    font-weight: 600;
+}
+
+.inner-dashboard label{
+    font-size: 14px;
+    font-weight: 500;
+    height: 30px;
+}
+
+.filter-option{
+    display: inline-flex;
+    padding-block: var(--padding-block-small);
+    gap:8px;
+    align-items: center;
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-small);
+    padding-inline: var(--padding-inline-small);
+}
+
+.filter-option input{
+    height: 30px;
+}
+
+.output{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding-inline: var(--padding-inline-small);
+}
+
+.output div{
+    display: flex;
+    width: 100%;
+    font-size:14px;
+    border-bottom: 1px solid var(--border-subtle);
+    gap:8px;
+    padding-inline: var(--padding-inline-small);
+    padding-block: 4px;
+    height: 40px;
+    align-items: center;
+    text-align: center;
+}
+
+.output div:first-child{
+    height: 50px;
+    background-color: var(--secondary-color);
+    border-radius: var(--radius-small) var(--radius-small) 0 0;
+}
+
+.output h2{
+    text-align: center;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+    align-self: center;
+    flex: 1;
+}
+
+.output data{
+    font-size: 14px;
+    font-weight: 400;
+    flex:1;
+    padding-inline: 4px;
+}
+
+.output button{
+    font-size: 14px;
+    font-weight: 500;
+    padding: var(--padding-buttonsmall);
+}
+
+/*---- POP-UP ----*/
+
+/* ---- Issue Detail Popup ---- */
+.detail-modal {
+  margin: auto;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-large);
+  background-color: var(--bg-surface);
+  color: var(--main-text);
+  width: min(92%, 520px);
+  padding: var(--padding-block-large) var(--padding-inline-large);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.detail-modal::backdrop {
+  background-color: rgba(39, 39, 42, 0.45);
+  backdrop-filter: blur(5px);
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: var(--padding-block-small);
+  margin-bottom: var(--padding-block-small);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.modal-header h2 {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.close-btn {
+  background-color: var(--accent-color);
+  color: var(--inverse-text);
+  border: none;
+  border-radius: var(--radius-small);
+  width: 32px;
+  height: 32px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.modal-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+
+@media(max-width:480px){
+
+.filter-option{
+    width: 100%;
+}
+
+.filter-option select,
+.filter-option button{
+    flex:1;
+}
+
+.first{
+    gap:16px;
+}
+
+.output h2,
+.output data{
+    font-size:10px;
+    font-weight: 400;
+    padding: 0;
+}
+
+.output button{
+    padding: 4px;
+}
+
+.output div{
+    gap:4px;
+}
+
+.output div:last-child{
+    border-radius: var(--radius-small);
+}
+
+.output{
+    padding: 0;
+}
+
+.nav-action a{
+    flex:1;
+    width:100%;
+}
+
+
+
+}

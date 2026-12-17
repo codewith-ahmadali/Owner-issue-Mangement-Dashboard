@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="User's Portfolio">
+        <link rel="stylesheet" href="complain.css">
+        <script src="script.js" defer></script>
+        <title>User's | Portfolio</title>
+    </head>
+    <body id="top">
+    <header class="outer-navbar">
+        <div class="inner-navbar">
+            <a href="#top" class="logo">Building watch</a>
+            <div class="nav-action">
+                <a href="tenants.html">Go to Tenants View</a>
+            </div>
+        </div>
+    </header>
+    <main class="dashboard-main">
+        <div class="inner-dashboard first">
+                <button type="button" class="fulllist-btn">Full Issues list</button>
+                <div class="filter-option">
+                    <select name="severity" id="severity">
+                        <option value="all">For All severty</option>
+                    </select>
+                    <select name="building-no" id="building-no">
+                        <option value="all">All buildings</option>
+                    </select>
+                    <button type="button" class="filter-btn">Filter</button>
+                </div>
+        </div>
+        <div class="inner-dashboard output">
+            <div>
+            </div>
+        </div>
+    </main>
+    <footer class="outer-footer">
+            <div class="inner-footer">
+                <p>&copy; 2026 User</p>
+            </div>
+    </footer>
+    <dialog id="detail-modal" class="detail-modal">
+  <div class="modal-header">
+    <h2 id="modal-title">Issue Details</h2>
+    <button type="button" id="close-modal" class="close-btn">&times;</button>
+  </div>
+  <div id="modal-body" class="modal-body"></div>
+</dialog>
+    </body>
+</html>
